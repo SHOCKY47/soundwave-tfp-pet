@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+preview/
+src/robot_666x720.png
